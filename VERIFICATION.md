@@ -4,7 +4,7 @@ The source of record for this edition is the numbered notebook under `book/noteb
 
 The default build uses local data and keeps **View Source Code** disabled. Once a revision is public, set `PFF_SOURCE_REVISION` to its full 40-character commit ID before building. The build checks the bytes of all 60 remote notebooks against this checkout before enabling links to that revision. A mismatch or inaccessible file stops the build. Keep the variable unset during offline work.
 
-Each project embeds its filename, byte count and digest from the catalog. The offline edition leaves `DATA_REVISION` unset. For a hosted edition, verify all eleven files against the catalog at one immutable public commit before pinning that commit in both notebook variants and updating their setup notes. Build with the same commit in `PFF_DATA_REVISION`. The reader rejects conflicting revisions and checks the five project inputs again. Case Study 2 still requires the complete local engine.
+Each project embeds its filename, byte count, digest and the [data commit](https://github.com/Hexus-Tech/Python-for-Finance/commit/591e741104831bf384e97c765f1dbac55fd2b8dd). The default reader build checks the local catalog and these pins without fetching files. Set `PFF_DATA_REVISION` to this same commit to repeat the remote check at build time. Case Study 2 needs the entire local engine.
 
 ## Recover a dataset
 

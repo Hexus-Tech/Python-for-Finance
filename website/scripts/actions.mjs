@@ -4,7 +4,9 @@ const project='Hexus-Tech/Python-for-Finance';
 const slug=s=>s.split('/').map(encodeURIComponent).join('/');
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const revision=process.env.PFF_SOURCE_REVISION;
+const pinnedData='591e741104831bf384e97c765f1dbac55fd2b8dd';
 const dataRev=process.env.PFF_DATA_REVISION;
+if(dataRev && dataRev!==pinnedData)throw Error('Unexpected data revision');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const colab=read('colab.json'), datasets=read('../book/datasets.json');
 if(Object.keys(colab).length!==60||new Set(Object.values(colab)).size!==60)throw Error('Expected 60 distinct Colab IDs');
@@ -33,14 +35,14 @@ export async function actions(row){
   if(!name || datasets[name].sha256!==sha(fs.readFileSync('../book/data/'+name)))throw Error('Unexpected project dataset');
   const text=read('../'+file).cells.map(c=>[c.source].flat().join('')).join('\n');
   const pin=text.match(/^DATA_REVISION = (None|"[a-f0-9]{40}")$/m)?.[1];
-  if(pin!==(dataRev?JSON.stringify(dataRev):'None') ||
+  if(pin!==JSON.stringify(pinnedData) ||
      !text.includes('DATA_FILE = "'+name+'"') ||
      !text.includes('DATA_SHA256 = "'+datasets[name].sha256+'"') ||
      !text.includes('DATA_BYTES = '+datasets[name].bytes+'\n'))
     throw Error('Notebook and catalog disagree: '+file);
   if(dataRev)await verified(dataRev,'book/data/'+name);
   const notes=[...text.matchAll(/^> \*\*Running in Colab\?\*\* (.+)$/gm)];
-  if(notes.length!==1 || Boolean(dataRev)===notes[0][1].includes('until a verified'))throw Error('Check setup note: '+file);
+  if(notes.length!==1 || notes[0][1].includes('until a verified'))throw Error('Check setup note: '+file);
   notice='<p class="run-note"><strong>Running in Colab?</strong> '+notes[0][1].replaceAll('&','&amp;').replaceAll('<','&lt;')+'</p>';
  }
  return intro+source+'</div>'+notice;

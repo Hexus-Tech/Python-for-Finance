@@ -59,7 +59,7 @@ jupyter lab CONTENTS.ipynb
 The [Chapter 1 notebook in Google Colab](https://colab.research.google.com/drive/1p79XE76XtuSlBfT37ZBZCWGYgrog-Dpn) is a starting point for browser practice. The reader’s **Open in Colab** links point to the corresponding notebooks on Google Drive. Access depends on file permissions. Run a working copy so your changes stay separate. The hosted environment can differ from the local one.
 
 - Chapters 7 and 8 use `numpy_financial`. In a fresh Colab runtime, run `%pip install -q numpy-financial==1.0.0` in a cell before the imports.
-- Each milestone project needs its matching CSV from [book/data](book/data/). Run the project from the local book folder in this edition. The notebook locates and verifies the data itself. Once the notebook includes a verified public data revision, an empty Colab session can retrieve the CSV automatically.
+- Each milestone project uses a matching CSV from [book/data](book/data/). In a fresh session, run the cells in order. The notebook retrieves a missing CSV from the [verified data revision](https://github.com/Hexus-Tech/Python-for-Finance/tree/591e741104831bf384e97c765f1dbac55fd2b8dd/book/data) and checks its size and SHA-256 before analysis. A different local file stops the check and stays untouched.
 - Case Study 2 runs a separate Python process. Read it online and run it in JupyterLab with [the complete engine](book/case_study_2/).
 
 ## Reproduce the data
