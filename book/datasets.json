@@ -1,0 +1,68 @@
+{
+ "case-study-2-market-data.csv": {
+  "sha256": "769bdc3392686a10ed561b90a68c875b618ba3a8aad4a9bd383b507ec47e366b",
+  "bytes": 11128,
+  "dictionary": "case-study-2-market-data_DATA_DICTIONARY.ipynb",
+  "origin": "synthetic, deterministic educational data."
+ },
+ "financial-analysis-panel.csv": {
+  "sha256": "cc217c245c796f40174437bcf972bc697df0c445d66e6d556a5116da52a76418",
+  "bytes": 640,
+  "dictionary": "financial-analysis-panel_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned synthetic educational data; not historical market evidence"
+ },
+ "market-data-quality-sample.csv": {
+  "sha256": "d8276b4ea2f426e2eceea2c3ed39783660ce3bfcf75d30917b59150095d14650",
+  "bytes": 163,
+  "dictionary": "market-data-quality-sample_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned synthetic educational data with deliberate quality defects; not historical market evidence"
+ },
+ "milestone-1-market-quality-raw.csv": {
+  "sha256": "6b6baab4208720e7cd603e39c4072291d1631399c1e00ec0083c7f1b58c2bca8",
+  "bytes": 556,
+  "dictionary": "milestone-1-market-quality-raw_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned deterministic synthetic educational data with deliberate quality defects"
+ },
+ "milestone-2-tail-risk-raw.csv": {
+  "sha256": "d16067d43d7c5dcde3d16b516b19f960d349f35802309a6cc62a56770a5ea3ca",
+  "bytes": 2356,
+  "dictionary": "milestone-2-tail-risk-raw_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned deterministic synthetic educational data with deliberate quality defects"
+ },
+ "milestone-3-index-tracking-raw.csv": {
+  "sha256": "5639fb633363089e80fcc64a174499d5f59afb55a42e4aa3149138d0d9666f72",
+  "bytes": 30399,
+  "dictionary": "milestone-3-index-tracking-raw_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned deterministic synthetic educational data with deliberate quality defects"
+ },
+ "milestone-4-strategy-prices-raw.csv": {
+  "sha256": "ebb8e2fd241fdba0b08183e270c652af2fc0f866c15939a707518d1a7e1ef685",
+  "bytes": 9957,
+  "dictionary": "milestone-4-strategy-prices-raw_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned deterministic synthetic educational data with deliberate quality defects"
+ },
+ "milestone-5-crypto-returns-raw.csv": {
+  "sha256": "70ba45bbb86b92948ae2989ef9e74f42bab9eb5cb168131043f426da04197433",
+  "bytes": 25941,
+  "dictionary": "milestone-5-crypto-returns-raw_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned deterministic synthetic educational data with deliberate quality defects"
+ },
+ "pandas-finance-lab.csv": {
+  "sha256": "56bad4be3206b1f5c7fc7ecf7fa17ffe35ff938846c4d6bd050f4c588ebb13db",
+  "bytes": 2439,
+  "dictionary": "pandas-finance-lab_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned synthetic educational data; not historical market evidence"
+ },
+ "pandas-holdings-sample.csv": {
+  "sha256": "17d22a049aa1eaad77086609dbf21165937327217f36d069c966d743ffe0a90b",
+  "bytes": 132,
+  "dictionary": "pandas-holdings-sample_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned synthetic educational data; not historical holdings or market evidence"
+ },
+ "weekly-finance-sales.csv": {
+  "sha256": "4bbb0554fed42b920ed8399d2f5ded997eceb6b32ffc26126fd6b6e377f7692e",
+  "bytes": 245,
+  "dictionary": "weekly-finance-sales_DATA_DICTIONARY.ipynb",
+  "origin": "project-owned synthetic educational data with one deliberate missing value"
+ }
+}
