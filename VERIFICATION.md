@@ -2,7 +2,7 @@
 
 The source of record for this edition is the numbered notebook under `book/notebooks/`. The [reading order](website/reading-order.json) stores paths relative to `book/`. The [Colab mapping](website/colab.json) uses these same keys. A private account’s successful access does not establish public access.
 
-The default build uses local data and keeps **View Source Code** disabled. Once a revision is public, set `PFF_SOURCE_REVISION` to its full 40-character commit ID before building. The build checks the bytes of all 60 remote notebooks against this checkout before enabling links to that revision. A mismatch or inaccessible file stops the build. Keep the variable unset during offline work.
+The reader links each lesson to its [verified notebook revision](https://github.com/Hexus-Tech/Python-for-Finance/tree/2cbf66c0cab410d3f4d9cab9e6fdbf66a8306236/book/notebooks). A local build checks all 60 notebook digests in the reading order without contacting GitHub. To repeat the remote verification, set `PFF_SOURCE_REVISION` to that commit before building. The build stops on a mismatch. After changing a notebook, verify its replacement commit and update the source revision and corresponding digest together.
 
 Each project embeds its filename, byte count, digest and the [data commit](https://github.com/Hexus-Tech/Python-for-Finance/commit/591e741104831bf384e97c765f1dbac55fd2b8dd). The default reader build checks the local catalog and these pins without fetching files. Set `PFF_DATA_REVISION` to this same commit to repeat the remote check at build time. Case Study 2 needs the entire local engine.
 

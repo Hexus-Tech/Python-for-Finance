@@ -3,7 +3,9 @@ import {createHash} from 'node:crypto';
 const project='Hexus-Tech/Python-for-Finance';
 const slug=s=>s.split('/').map(encodeURIComponent).join('/');
 const sha=b=>createHash('sha256').update(b).digest('hex');
-const revision=process.env.PFF_SOURCE_REVISION;
+const revision='2cbf66c0cab410d3f4d9cab9e6fdbf66a8306236';
+if(process.env.PFF_SOURCE_REVISION && process.env.PFF_SOURCE_REVISION!==revision)
+ throw Error('Unexpected source revision');
 const pinnedData='591e741104831bf384e97c765f1dbac55fd2b8dd';
 const dataRev=process.env.PFF_DATA_REVISION;
 if(dataRev && dataRev!==pinnedData)throw Error('Unexpected data revision');
@@ -23,11 +25,10 @@ export async function actions(row){
  if(!/^https:\/\/colab\.research\.google\.com\/drive\/[\w-]+$/.test(url))throw Error('No Colab ID for '+row.path);
  const file='book/'+row.path;
  const intro='<div class="book-actions"><a class="colab" href="'+url+'" target="_blank" rel="noopener noreferrer">Open in Colab</a>';
- let source='<button disabled type="button" title="Available when the source is published on GitHub">View Source Code</button>';
- if(revision){
-   await verified(revision,file);
-   source='<a class="source" href="https://github.com/'+project+'/blob/'+revision+'/'+slug(file)+'">View Source Code</a>';
- }
+ if(sha(fs.readFileSync('../'+file))!==row.sourceSha256)
+   throw Error('Notebook differs from the verified GitHub source: '+file);
+ if(process.env.PFF_SOURCE_REVISION)await verified(revision,file);
+ const source='<a class="source" href="https://github.com/'+project+'/blob/'+revision+'/'+slug(file)+'">View Source Code</a>';
  const projectNo=row.title.match(/^Milestone Project (\d+)\./)?.[1];
  let notice='';
  if(projectNo){

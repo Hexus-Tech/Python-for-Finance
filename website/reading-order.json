@@ -17,42 +17,50 @@
   {
     "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/01 Chapter - Getting Started with Jupyter and Python for Finance.ipynb",
     "title": "Chapter 1. Getting Started with Jupyter and Python for Finance",
-    "route": "foundations/getting-started-python-finance/"
+    "route": "foundations/getting-started-python-finance/",
+    "sourceSha256": "42c1257d2608d9783a65bfe51a6bf9eddb7e5b90869926aa3bf08930664a1d13"
   },
   {
     "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/02 Chapter - Python as a Financial Calculator.ipynb",
     "title": "Chapter 2. Python as a Financial Calculator",
-    "route": "foundations/python-financial-calculator/"
+    "route": "foundations/python-financial-calculator/",
+    "sourceSha256": "60269f67d782e52b1f93771972b6c473ee68d2e63c79fdd2b3ba3620d1eb7453"
   },
   {
     "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/03 Chapter - Collections and Cash-Flow Schedules.ipynb",
     "title": "Chapter 3. Collections and Cash-Flow Schedules",
-    "route": "foundations/collections-cash-flow-schedules/"
+    "route": "foundations/collections-cash-flow-schedules/",
+    "sourceSha256": "f2d3a8ed67a1f015e3266e9b19e92b2a1f10a5e0a07bd491e21427d5d0edabc8"
   },
   {
     "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/04 Chapter - Loops and Repeated Financial Calculations.ipynb",
     "title": "Chapter 4. Loops and Repeated Financial Calculations",
-    "route": "foundations/loops-repeated-financial-calculations/"
+    "route": "foundations/loops-repeated-financial-calculations/",
+    "sourceSha256": "780796719c32fd7ff19f1647b2d1f3e05c41db4ac9c536b317cacc7ca6b97084"
   },
   {
     "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/05 Chapter - Conditions and Financial Decision Rules.ipynb",
     "title": "Chapter 5. Conditions and Financial Decision Rules",
-    "route": "foundations/conditions-financial-decision-rules/"
+    "route": "foundations/conditions-financial-decision-rules/",
+    "sourceSha256": "cdc64d2914e75801497a5be1f4b36f72e7f8e2cc0c3683c700169c0f13c72a8e"
   },
   {
     "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/06 Chapter - Functions, Validation, and Basic Debugging.ipynb",
     "title": "Chapter 6. Functions, Validation, and Basic Debugging",
-    "route": "foundations/functions-validation-debugging/"
+    "route": "foundations/functions-validation-debugging/",
+    "sourceSha256": "9e5f02434e66da67d55cb0579d51ad028b2330d86f3c735ccf7df77491b9b630"
   },
   {
     "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/07 Chapter - Time Value of Money and Annuities.ipynb",
     "title": "Chapter 7. Time Value of Money and Annuities",
-    "route": "foundations/time-value-money-annuities/"
+    "route": "foundations/time-value-money-annuities/",
+    "sourceSha256": "5e8d6f05eae2a0334a4029575afb2fb6bda253282d0c692c63cc851aff565ce1"
   },
   {
     "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/08 Chapter - Capital Budgeting - NPV, IRR and Project Comparisons.ipynb",
     "title": "Chapter 8. Capital Budgeting: NPV, IRR and Project Comparisons",
-    "route": "foundations/capital-budgeting-npv-irr/"
+    "route": "foundations/capital-budgeting-npv-irr/",
+    "sourceSha256": "a4a0cc0531e6b21072eccd50a93dc8bf1a08cc5016211beb4e0aa733398ff44a"
   },
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/00 Start Here - Section 02.ipynb",
@@ -62,42 +70,50 @@
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/09 Chapter - NumPy and Vectorized Financial Computation.ipynb",
     "title": "Chapter 9. NumPy and Vectorized Financial Computation",
-    "route": "financial-data/numpy-vectorized-financial-computation/"
+    "route": "financial-data/numpy-vectorized-financial-computation/",
+    "sourceSha256": "2399e937930067418b5c20e5271e004361f05fe0dc4f6b25d2a1481ebe248e61"
   },
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/10 Chapter - pandas Fundamentals for Financial Tables.ipynb",
     "title": "Chapter 10. pandas Fundamentals for Financial Tables",
-    "route": "financial-data/pandas-fundamentals-financial-tables/"
+    "route": "financial-data/pandas-fundamentals-financial-tables/",
+    "sourceSha256": "859e06569e0651635987c14a439acf34250f7081f0f773bcb6b9aa8a1a013e65"
   },
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/11 Chapter - Selecting, Cleaning, and Validating Financial Data.ipynb",
     "title": "Chapter 11. Selecting, Cleaning, and Validating Financial Data",
-    "route": "financial-data/selecting-cleaning-validating-data/"
+    "route": "financial-data/selecting-cleaning-validating-data/",
+    "sourceSha256": "e1883439125287890277e594819e6ad5564b2636e3ed4ecfbe75f4732090c1c8"
   },
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/12 Chapter - Exploratory Financial Analysis.ipynb",
     "title": "Chapter 12. Exploratory Financial Analysis",
-    "route": "financial-data/exploratory-financial-analysis/"
+    "route": "financial-data/exploratory-financial-analysis/",
+    "sourceSha256": "5f1b5eb52dc5c1295a596853fc8b9651e146ac4820e52afde47a84aa59489024"
   },
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/13 Chapter - Financial Visualization with Python.ipynb",
     "title": "Chapter 13. Financial Visualization with Python",
-    "route": "financial-data/financial-visualization-python/"
+    "route": "financial-data/financial-visualization-python/",
+    "sourceSha256": "818f511c1b4ffe89d75be5f950d2ea512b371d62a2010864438b27c367d7892a"
   },
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/14 Chapter - Financial Time Series.ipynb",
     "title": "Chapter 14. Financial Time Series",
-    "route": "financial-data/financial-time-series/"
+    "route": "financial-data/financial-time-series/",
+    "sourceSha256": "6d5d9a9f8a03ddc00748b9f0fd00c0c03202fd91506d51bcdfb12bea626bc397"
   },
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/15 Chapter - Returns and Cumulative Performance.ipynb",
     "title": "Chapter 15. Returns and Cumulative Performance",
-    "route": "financial-data/returns-cumulative-performance/"
+    "route": "financial-data/returns-cumulative-performance/",
+    "sourceSha256": "32cc47aaec47145d7179ca6fc80316c80dba394a376dfc0a3bce89b88d506436"
   },
   {
     "path": "notebooks/02 Section - Numerical Computing and Financial Data/15A Milestone Project 01 - Market Data Quality and Returns Brief.ipynb",
     "title": "Milestone Project 1. Market Data Quality and Returns Brief",
-    "route": "projects/milestone-project-1/"
+    "route": "projects/milestone-project-1/",
+    "sourceSha256": "88d1943ce057e3e04b40efacb68fb2aea4f8ff51c5ac750976e933b492df9b84"
   },
   {
     "path": "notebooks/03 Section - Applied Statistics for Finance/00 Start Here - Section 03.ipynb",
@@ -107,22 +123,26 @@
   {
     "path": "notebooks/03 Section - Applied Statistics for Finance/16 Chapter - Descriptive Statistics and Financial Distributions.ipynb",
     "title": "Chapter 16. Descriptive Statistics and Financial Distributions",
-    "route": "statistics/descriptive-statistics-distributions/"
+    "route": "statistics/descriptive-statistics-distributions/",
+    "sourceSha256": "d51a5f5f2f4ef0f281f7649979ac04ae8db3bf18a31327fea92a85489103ea5d"
   },
   {
     "path": "notebooks/03 Section - Applied Statistics for Finance/17 Chapter - Sampling, Confidence Intervals, and Hypothesis Tests.ipynb",
     "title": "Chapter 17. Sampling, Confidence Intervals, and Hypothesis Tests",
-    "route": "statistics/sampling-confidence-hypothesis-testing/"
+    "route": "statistics/sampling-confidence-hypothesis-testing/",
+    "sourceSha256": "77bcec6568eeae1f17ff0407620de1e0825ddb5f634cf739668811bc39bcb397"
   },
   {
     "path": "notebooks/03 Section - Applied Statistics for Finance/18 Chapter - Covariance and Correlation.ipynb",
     "title": "Chapter 18. Covariance and Correlation",
-    "route": "statistics/covariance-correlation/"
+    "route": "statistics/covariance-correlation/",
+    "sourceSha256": "94dce0299c9464228ef96def564cb47eeec73bec0d8cc7c701b555c46fa363fb"
   },
   {
     "path": "notebooks/03 Section - Applied Statistics for Finance/19 Chapter - Regression Intuition and Diagnostics.ipynb",
     "title": "Chapter 19. Regression Intuition and Diagnostics",
-    "route": "statistics/regression-intuition-diagnostics/"
+    "route": "statistics/regression-intuition-diagnostics/",
+    "sourceSha256": "b431f4d32e99be268ce0e17c3f1ac1a7b7a1867bd41cb5326ec52577cf88a36b"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/00 Start Here - Section 04.ipynb",
@@ -132,62 +152,74 @@
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/20 Chapter - Risk Foundations and Performance Metrics.ipynb",
     "title": "Chapter 20. Risk Foundations and Performance Metrics",
-    "route": "risk-portfolios/risk-foundations-performance-metrics/"
+    "route": "risk-portfolios/risk-foundations-performance-metrics/",
+    "sourceSha256": "02d0eff4dd03b1ddce8bdb9cb99d8211b9432cf758619a0d84c55d345ce33131"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/21 Chapter - Volatility, Drawdowns, and Risk-Adjusted Performance.ipynb",
     "title": "Chapter 21. Volatility, Drawdowns, and Risk-Adjusted Performance",
-    "route": "risk-portfolios/volatility-drawdowns-risk-adjusted-performance/"
+    "route": "risk-portfolios/volatility-drawdowns-risk-adjusted-performance/",
+    "sourceSha256": "514ba6f315a64df35379cff27e2817935333805553758557d99337465e5275ca"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/22 Chapter - Position Sizing, Leverage, and Control Rules.ipynb",
     "title": "Chapter 22. Position Sizing, Leverage, and Control Rules",
-    "route": "risk-portfolios/position-sizing-leverage-control/"
+    "route": "risk-portfolios/position-sizing-leverage-control/",
+    "sourceSha256": "7a3958a933cba52597deb290018d359d61a81616b7d093f5b53ff29edcf6c9d0"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/23 Chapter - Monte Carlo, VaR, CVaR, and Path Dependence.ipynb",
     "title": "Chapter 23. Monte Carlo, VaR, CVaR, and Path Dependence",
-    "route": "risk-portfolios/monte-carlo-var-cvar-path-dependence/"
+    "route": "risk-portfolios/monte-carlo-var-cvar-path-dependence/",
+    "sourceSha256": "11aa032b5e392e00ab2d9a45c14daf285353d1f0181431f1b3ea44272ee446db"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/23A Milestone Project 02 - Tail-Risk Simulation and Withdrawal Stress Test.ipynb",
     "title": "Milestone Project 2. Tail-Risk Simulation and Withdrawal Stress Test",
-    "route": "projects/milestone-project-2/"
+    "route": "projects/milestone-project-2/",
+    "sourceSha256": "8441692cd74aa24c3950578615e663034bae1e4d81579bf767f9f74603f9f31a"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/24 Chapter - Portfolio Foundations and Diversification.ipynb",
     "title": "Chapter 24. Portfolio Foundations and Diversification",
-    "route": "risk-portfolios/portfolio-foundations-diversification/"
+    "route": "risk-portfolios/portfolio-foundations-diversification/",
+    "sourceSha256": "62a1980c65705ccfb74233773bad71181da952c3d8369b160bcacfa071414cb9"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/25 Chapter - Portfolio Simulation and Rebalancing.ipynb",
     "title": "Chapter 25. Portfolio Simulation and Rebalancing",
-    "route": "risk-portfolios/portfolio-simulation-rebalancing/"
+    "route": "risk-portfolios/portfolio-simulation-rebalancing/",
+    "sourceSha256": "1d12d1c17593cffc01251aadf91489787e1564e5a3b47402da865ccc1ec89ae3"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/26 Chapter - Portfolio Optimization and Estimation Risk.ipynb",
     "title": "Chapter 26. Portfolio Optimization and Estimation Risk",
-    "route": "risk-portfolios/portfolio-optimization-estimation-risk/"
+    "route": "risk-portfolios/portfolio-optimization-estimation-risk/",
+    "sourceSha256": "21c1c1acd70d6837c88fd1d4339069538d7daef163515e33cff82e9e210aceea"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/27 Chapter - Indexes, Benchmarks, and Tracking.ipynb",
     "title": "Chapter 27. Indexes, Benchmarks, and Tracking",
-    "route": "risk-portfolios/indexes-benchmarks-tracking/"
+    "route": "risk-portfolios/indexes-benchmarks-tracking/",
+    "sourceSha256": "6de28bf5a111b40212cd4561f40594ac027a96880d2ff06592bcfd5212ee7f62"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/28 Chapter - CAPM, Alpha, Beta, and Factor Models.ipynb",
     "title": "Chapter 28. CAPM, Alpha, Beta, and Factor Models",
-    "route": "risk-portfolios/capm-alpha-beta-factor-models/"
+    "route": "risk-portfolios/capm-alpha-beta-factor-models/",
+    "sourceSha256": "f1e4e60ef1a82bbc67509ddb2df67b0e95f6207831faa0d3700286082eebd371"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/28A Milestone Project 03 - Index Tracking Portfolio Forward Test.ipynb",
     "title": "Milestone Project 3. Index Tracking Portfolio Forward Test",
-    "route": "projects/milestone-project-3/"
+    "route": "projects/milestone-project-3/",
+    "sourceSha256": "b334a82e4c9b6e527bc794b31882ec3bbc9c3b5511d7b4c68f9d9dc9e782c7b9"
   },
   {
     "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/28B Case Study 01 - Client Portfolio Review and Sector Alpha Report.ipynb",
     "title": "Case Study 1. Client Portfolio Review and Sector Alpha Report",
-    "route": "projects/case-study-1/"
+    "route": "projects/case-study-1/",
+    "sourceSha256": "78b4a7a7c58d8bb75570da21f4d79a37f9ab943765647f634d68f5c2b15047ef"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/00 Start Here - Section 05.ipynb",
@@ -197,52 +229,62 @@
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/29 Chapter - Algorithmic Trading as a Research Process.ipynb",
     "title": "Chapter 29. Algorithmic Trading as a Research Process",
-    "route": "trading/algorithmic-trading-research-process/"
+    "route": "trading/algorithmic-trading-research-process/",
+    "sourceSha256": "b43eba87cc0299d8416b16631a53893557c9f4eb6db8f5bf1944ab11094c0b11"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/30 Chapter - Technical Analysis Fundamentals.ipynb",
     "title": "Chapter 30. Technical Analysis Fundamentals",
-    "route": "trading/technical-analysis-fundamentals/"
+    "route": "trading/technical-analysis-fundamentals/",
+    "sourceSha256": "b683debcf282ff71c0c04fc6b1b404aa613a8e06da170dd15ce93319230d312b"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/31 Chapter - Trend Indicators.ipynb",
     "title": "Chapter 31. Trend Indicators",
-    "route": "trading/trend-indicators/"
+    "route": "trading/trend-indicators/",
+    "sourceSha256": "4cdc126ba97f4be9eef6594760544cf77b1b8b05cb0c562ee154cc960f70c242"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/32 Chapter - Momentum Indicators.ipynb",
     "title": "Chapter 32. Momentum Indicators",
-    "route": "trading/momentum-indicators/"
+    "route": "trading/momentum-indicators/",
+    "sourceSha256": "8ca44716463c0112dcb4071f9af3d56bf2d6c973eb5c5b31b6850d439dc778e0"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/33 Chapter - Volatility and Key-Level Features.ipynb",
     "title": "Chapter 33. Volatility and Key-Level Features",
-    "route": "trading/volatility-key-level-features/"
+    "route": "trading/volatility-key-level-features/",
+    "sourceSha256": "27738ec1a799bb6323e4fae2a41341d6584cec8c917b4594387bef61f9a683e7"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/34 Chapter - Combining Features and Signals.ipynb",
     "title": "Chapter 34. Combining Features and Signals",
-    "route": "trading/combining-features-signals/"
+    "route": "trading/combining-features-signals/",
+    "sourceSha256": "c7951230ccdfbe004749feaf26e4b524876d37ccd17c5ff2e3a23e9e6bda9104"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/35 Chapter - Vectorized Backtesting.ipynb",
     "title": "Chapter 35. Vectorized Backtesting",
-    "route": "trading/vectorized-backtesting/"
+    "route": "trading/vectorized-backtesting/",
+    "sourceSha256": "740134e7f8c9f6011d859bbd484f8ef65796ad6109b9f3500a9509c32e119527"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/36 Chapter - Costs, Biases, and Robustness.ipynb",
     "title": "Chapter 36. Costs, Biases, and Robustness",
-    "route": "trading/costs-biases-robustness/"
+    "route": "trading/costs-biases-robustness/",
+    "sourceSha256": "3ced4238ffbcdd7307357b2328a0f72e496ac5aef7fd35143fbda42b6d7c8261"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/37 Chapter - Forward Testing and Out-of-Sample Evaluation.ipynb",
     "title": "Chapter 37. Forward Testing and Out-of-Sample Evaluation",
-    "route": "trading/forward-testing-out-of-sample/"
+    "route": "trading/forward-testing-out-of-sample/",
+    "sourceSha256": "12a7cf21dca6b7ddbf4a3c9653d2fc305d2c2a49c7cd48d1091aca11e183807d"
   },
   {
     "path": "notebooks/05 Section - Systematic Strategy Research/37A Milestone Project 04 - Strategy Robustness and Forward-Test Notebook.ipynb",
     "title": "Milestone Project 4. Strategy Robustness and Forward-Test Notebook",
-    "route": "projects/milestone-project-4/"
+    "route": "projects/milestone-project-4/",
+    "sourceSha256": "d6ef3c7d4722d39b93b9ca8908fd777be705bc966c612b3f3e22312fe1603e5d"
   },
   {
     "path": "notebooks/06 Section - Public APIs and Crypto Markets/00 Start Here - Section 06.ipynb",
@@ -252,32 +294,38 @@
   {
     "path": "notebooks/06 Section - Public APIs and Crypto Markets/38 Chapter - Public Market Data APIs and Data Contracts.ipynb",
     "title": "Chapter 38. Public Market Data APIs and Data Contracts",
-    "route": "crypto/public-market-data-apis/"
+    "route": "crypto/public-market-data-apis/",
+    "sourceSha256": "0cd57aec4e9907dd122f4cc0ea4adb10fdd9c39e2618974be6ca7606944c39f4"
   },
   {
     "path": "notebooks/06 Section - Public APIs and Crypto Markets/39 Chapter - Crypto Market Structure, Data, and Returns.ipynb",
     "title": "Chapter 39. Crypto Market Structure, Data, and Returns",
-    "route": "crypto/crypto-market-structure-data-returns/"
+    "route": "crypto/crypto-market-structure-data-returns/",
+    "sourceSha256": "e5c681b2649cb116be43b23d511ff8aff66bdc830e4b335d38f098823f38d21e"
   },
   {
     "path": "notebooks/06 Section - Public APIs and Crypto Markets/40 Chapter - Crypto Indexes and Cross-Sectional Analysis.ipynb",
     "title": "Chapter 40. Crypto Indexes and Cross-Sectional Analysis",
-    "route": "crypto/crypto-indexes-cross-sectional-analysis/"
+    "route": "crypto/crypto-indexes-cross-sectional-analysis/",
+    "sourceSha256": "29d93de5d71e91db753d85a0160973a13c813948b7f8b05a8618344f86ad166a"
   },
   {
     "path": "notebooks/06 Section - Public APIs and Crypto Markets/41 Chapter - Crypto Portfolios, Rebalancing, and Optimization.ipynb",
     "title": "Chapter 41. Crypto Portfolios, Rebalancing, and Optimization",
-    "route": "crypto/crypto-portfolios-rebalancing-optimization/"
+    "route": "crypto/crypto-portfolios-rebalancing-optimization/",
+    "sourceSha256": "aa37aca43f697b89510f605745232755b907797ae7a71b0b5ef77d31338c2485"
   },
   {
     "path": "notebooks/06 Section - Public APIs and Crypto Markets/42 Chapter - Spot, Futures, Leverage, and Exchange API Safety.ipynb",
     "title": "Chapter 42. Spot, Futures, Leverage, and Exchange API Safety",
-    "route": "crypto/spot-futures-leverage-api-safety/"
+    "route": "crypto/spot-futures-leverage-api-safety/",
+    "sourceSha256": "e0be351fb52e6316cbb607e6cd3f62e6c51ffd1529a5c7a834abd0e1cb1c58a6"
   },
   {
     "path": "notebooks/06 Section - Public APIs and Crypto Markets/42A Milestone Project 05 - Crypto Rebalancing Drift and Turnover Memo.ipynb",
     "title": "Milestone Project 5. Crypto Rebalancing Drift and Turnover Memo",
-    "route": "projects/milestone-project-5/"
+    "route": "projects/milestone-project-5/",
+    "sourceSha256": "2ca15c74f6f247652715cd5fa6e1d6cdac9179dae63c1c283178dcaff3752d3b"
   },
   {
     "path": "notebooks/07 Section - Machine Learning for Finance/00 Start Here - Section 07.ipynb",
@@ -287,27 +335,32 @@
   {
     "path": "notebooks/07 Section - Machine Learning for Finance/43 Chapter - Machine Learning Foundations and Linear Baselines.ipynb",
     "title": "Chapter 43. Machine Learning Foundations and Linear Baselines",
-    "route": "machine-learning/ml-foundations-linear-baselines/"
+    "route": "machine-learning/ml-foundations-linear-baselines/",
+    "sourceSha256": "be8c7f0e399c1a9be9f4ad96bf7a556db67f13c41628370be6705ff2f21fec3a"
   },
   {
     "path": "notebooks/07 Section - Machine Learning for Finance/44 Chapter - Financial Classification and Regression.ipynb",
     "title": "Chapter 44. Financial Classification and Regression",
-    "route": "machine-learning/financial-classification-regression/"
+    "route": "machine-learning/financial-classification-regression/",
+    "sourceSha256": "11b90107edb58ad9c7be76aadd0bbc1fe67d8e426ff9adcc0f13a2556cceee39"
   },
   {
     "path": "notebooks/07 Section - Machine Learning for Finance/45 Chapter - Financial Feature Engineering and Leakage Control.ipynb",
     "title": "Chapter 45. Financial Feature Engineering and Leakage Control",
-    "route": "machine-learning/financial-feature-engineering-leakage/"
+    "route": "machine-learning/financial-feature-engineering-leakage/",
+    "sourceSha256": "07a28a3f7c90ff4f75fb85d66f1517884237f24170a487636ebea41c7efaf70d"
   },
   {
     "path": "notebooks/07 Section - Machine Learning for Finance/46 Chapter - Chronological Model Validation and Stability.ipynb",
     "title": "Chapter 46. Chronological Model Validation and Stability",
-    "route": "machine-learning/chronological-model-validation-stability/"
+    "route": "machine-learning/chronological-model-validation-stability/",
+    "sourceSha256": "1393b3362a71984e54af0f04221a1987067fcd3a4275a9e5c8d636c3b0cdc4d6"
   },
   {
     "path": "notebooks/07 Section - Machine Learning for Finance/47 Chapter - Neural Networks and Model Integration.ipynb",
     "title": "Chapter 47. Neural Networks and Model Integration",
-    "route": "machine-learning/neural-networks-model-integration/"
+    "route": "machine-learning/neural-networks-model-integration/",
+    "sourceSha256": "340ded4ffe6d31637cbb800de53fdb57e6dc483855559331f1fcd3efad16374d"
   },
   {
     "path": "notebooks/08 Section - Sequential Decisions and Reinforcement Learning/00 Start Here - Section 08.ipynb",
@@ -317,17 +370,20 @@
   {
     "path": "notebooks/08 Section - Sequential Decisions and Reinforcement Learning/48 Chapter - Sequential Decisions and Reinforcement Learning Concepts.ipynb",
     "title": "Chapter 48. Sequential Decisions and Reinforcement Learning Concepts",
-    "route": "reinforcement-learning/sequential-decisions-rl-concepts/"
+    "route": "reinforcement-learning/sequential-decisions-rl-concepts/",
+    "sourceSha256": "08d423e25570d68ef927b311004d028f135e074539c134ba8610ae32d378940b"
   },
   {
     "path": "notebooks/08 Section - Sequential Decisions and Reinforcement Learning/49 Chapter - Trading Environment Design and Q-Learning.ipynb",
     "title": "Chapter 49. Trading Environment Design and Q-Learning",
-    "route": "reinforcement-learning/trading-environment-q-learning/"
+    "route": "reinforcement-learning/trading-environment-q-learning/",
+    "sourceSha256": "5b16b63a599e5955fafae77687bb0f8a36815489cf1e8841283036d5e7fb7728"
   },
   {
     "path": "notebooks/08 Section - Sequential Decisions and Reinforcement Learning/50 Chapter - Advanced Agents, Evaluation, Limitations, and Ethics.ipynb",
     "title": "Chapter 50. Advanced Agents, Evaluation, Limitations, and Ethics",
-    "route": "reinforcement-learning/advanced-agents-evaluation-ethics/"
+    "route": "reinforcement-learning/advanced-agents-evaluation-ethics/",
+    "sourceSha256": "b8d56655f3408bf544b54f2c4195327a02547a4ec62901ebc2506837afaaf5b7"
   },
   {
     "path": "notebooks/09 Section - Safe Financial Systems Engineering/00 Start Here - Section 09.ipynb",
@@ -337,22 +393,26 @@
   {
     "path": "notebooks/09 Section - Safe Financial Systems Engineering/51 Chapter - Event-Driven Architecture, Modularity, Configuration, and Tests.ipynb",
     "title": "Chapter 51. Event-Driven Architecture, Modularity, Configuration, and Tests",
-    "route": "systems-engineering/event-driven-modular-architecture/"
+    "route": "systems-engineering/event-driven-modular-architecture/",
+    "sourceSha256": "072b7be0b27419cefabdafbc1db65ff4ac82ecacae35db8bed561b0eb29b7fa7"
   },
   {
     "path": "notebooks/09 Section - Safe Financial Systems Engineering/52 Chapter - Scheduling, State, Recovery, and Security.ipynb",
     "title": "Chapter 52. Scheduling, State, Recovery, and Security",
-    "route": "systems-engineering/scheduling-state-recovery-security/"
+    "route": "systems-engineering/scheduling-state-recovery-security/",
+    "sourceSha256": "a34106b09b360e8f5c232498dd1079605a91e2c556f909b839a90880426d4505"
   },
   {
     "path": "notebooks/09 Section - Safe Financial Systems Engineering/53 Chapter - Logs, Alerts, Observability, and Scaling Boundaries.ipynb",
     "title": "Chapter 53. Logs, Alerts, Observability, and Scaling Boundaries",
-    "route": "systems-engineering/logs-alerts-observability-scaling/"
+    "route": "systems-engineering/logs-alerts-observability-scaling/",
+    "sourceSha256": "a238dcd4e9db68a8e187037d443c5efdbad246efa52f8391e35273afdee5ebc2"
   },
   {
     "path": "notebooks/09 Section - Safe Financial Systems Engineering/53A Case Study 02 - Building a Local Quantitative Trading Engine.ipynb",
     "title": "Case Study 2. Building a Local Quantitative Trading Engine",
-    "route": "projects/case-study-2/"
+    "route": "projects/case-study-2/",
+    "sourceSha256": "83dfadde9bbeca29e8be076a06d0251441d24650d11bb8d6084a4cf008ecf002"
   },
   {
     "path": "notebooks/10 Reference and Closing/01 Projects and Applied Cases.ipynb",
