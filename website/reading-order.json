@@ -1,0 +1,377 @@
+[
+  {
+    "path": "CONTENTS.ipynb",
+    "title": "Home",
+    "route": ""
+  },
+  {
+    "path": "notebooks/00 Getting Started.ipynb",
+    "title": "Getting Started",
+    "route": "getting-started/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/00 Start Here - Section 01.ipynb",
+    "title": "Start Here",
+    "route": "foundations/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/01 Chapter - Getting Started with Jupyter and Python for Finance.ipynb",
+    "title": "Chapter 1. Getting Started with Jupyter and Python for Finance",
+    "route": "foundations/getting-started-python-finance/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/02 Chapter - Python as a Financial Calculator.ipynb",
+    "title": "Chapter 2. Python as a Financial Calculator",
+    "route": "foundations/python-financial-calculator/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/03 Chapter - Collections and Cash-Flow Schedules.ipynb",
+    "title": "Chapter 3. Collections and Cash-Flow Schedules",
+    "route": "foundations/collections-cash-flow-schedules/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/04 Chapter - Loops and Repeated Financial Calculations.ipynb",
+    "title": "Chapter 4. Loops and Repeated Financial Calculations",
+    "route": "foundations/loops-repeated-financial-calculations/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/05 Chapter - Conditions and Financial Decision Rules.ipynb",
+    "title": "Chapter 5. Conditions and Financial Decision Rules",
+    "route": "foundations/conditions-financial-decision-rules/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/06 Chapter - Functions, Validation, and Basic Debugging.ipynb",
+    "title": "Chapter 6. Functions, Validation, and Basic Debugging",
+    "route": "foundations/functions-validation-debugging/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/07 Chapter - Time Value of Money and Annuities.ipynb",
+    "title": "Chapter 7. Time Value of Money and Annuities",
+    "route": "foundations/time-value-money-annuities/"
+  },
+  {
+    "path": "notebooks/01 Section - Python from Zero and Financial Mathematics/08 Chapter - Capital Budgeting - NPV, IRR and Project Comparisons.ipynb",
+    "title": "Chapter 8. Capital Budgeting: NPV, IRR and Project Comparisons",
+    "route": "foundations/capital-budgeting-npv-irr/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/00 Start Here - Section 02.ipynb",
+    "title": "Start Here",
+    "route": "financial-data/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/09 Chapter - NumPy and Vectorized Financial Computation.ipynb",
+    "title": "Chapter 9. NumPy and Vectorized Financial Computation",
+    "route": "financial-data/numpy-vectorized-financial-computation/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/10 Chapter - pandas Fundamentals for Financial Tables.ipynb",
+    "title": "Chapter 10. pandas Fundamentals for Financial Tables",
+    "route": "financial-data/pandas-fundamentals-financial-tables/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/11 Chapter - Selecting, Cleaning, and Validating Financial Data.ipynb",
+    "title": "Chapter 11. Selecting, Cleaning, and Validating Financial Data",
+    "route": "financial-data/selecting-cleaning-validating-data/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/12 Chapter - Exploratory Financial Analysis.ipynb",
+    "title": "Chapter 12. Exploratory Financial Analysis",
+    "route": "financial-data/exploratory-financial-analysis/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/13 Chapter - Financial Visualization with Python.ipynb",
+    "title": "Chapter 13. Financial Visualization with Python",
+    "route": "financial-data/financial-visualization-python/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/14 Chapter - Financial Time Series.ipynb",
+    "title": "Chapter 14. Financial Time Series",
+    "route": "financial-data/financial-time-series/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/15 Chapter - Returns and Cumulative Performance.ipynb",
+    "title": "Chapter 15. Returns and Cumulative Performance",
+    "route": "financial-data/returns-cumulative-performance/"
+  },
+  {
+    "path": "notebooks/02 Section - Numerical Computing and Financial Data/15A Milestone Project 01 - Market Data Quality and Returns Brief.ipynb",
+    "title": "Milestone Project 1. Market Data Quality and Returns Brief",
+    "route": "projects/milestone-project-1/"
+  },
+  {
+    "path": "notebooks/03 Section - Applied Statistics for Finance/00 Start Here - Section 03.ipynb",
+    "title": "Start Here",
+    "route": "statistics/"
+  },
+  {
+    "path": "notebooks/03 Section - Applied Statistics for Finance/16 Chapter - Descriptive Statistics and Financial Distributions.ipynb",
+    "title": "Chapter 16. Descriptive Statistics and Financial Distributions",
+    "route": "statistics/descriptive-statistics-distributions/"
+  },
+  {
+    "path": "notebooks/03 Section - Applied Statistics for Finance/17 Chapter - Sampling, Confidence Intervals, and Hypothesis Tests.ipynb",
+    "title": "Chapter 17. Sampling, Confidence Intervals, and Hypothesis Tests",
+    "route": "statistics/sampling-confidence-hypothesis-testing/"
+  },
+  {
+    "path": "notebooks/03 Section - Applied Statistics for Finance/18 Chapter - Covariance and Correlation.ipynb",
+    "title": "Chapter 18. Covariance and Correlation",
+    "route": "statistics/covariance-correlation/"
+  },
+  {
+    "path": "notebooks/03 Section - Applied Statistics for Finance/19 Chapter - Regression Intuition and Diagnostics.ipynb",
+    "title": "Chapter 19. Regression Intuition and Diagnostics",
+    "route": "statistics/regression-intuition-diagnostics/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/00 Start Here - Section 04.ipynb",
+    "title": "Start Here",
+    "route": "risk-portfolios/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/20 Chapter - Risk Foundations and Performance Metrics.ipynb",
+    "title": "Chapter 20. Risk Foundations and Performance Metrics",
+    "route": "risk-portfolios/risk-foundations-performance-metrics/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/21 Chapter - Volatility, Drawdowns, and Risk-Adjusted Performance.ipynb",
+    "title": "Chapter 21. Volatility, Drawdowns, and Risk-Adjusted Performance",
+    "route": "risk-portfolios/volatility-drawdowns-risk-adjusted-performance/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/22 Chapter - Position Sizing, Leverage, and Control Rules.ipynb",
+    "title": "Chapter 22. Position Sizing, Leverage, and Control Rules",
+    "route": "risk-portfolios/position-sizing-leverage-control/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/23 Chapter - Monte Carlo, VaR, CVaR, and Path Dependence.ipynb",
+    "title": "Chapter 23. Monte Carlo, VaR, CVaR, and Path Dependence",
+    "route": "risk-portfolios/monte-carlo-var-cvar-path-dependence/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/23A Milestone Project 02 - Tail-Risk Simulation and Withdrawal Stress Test.ipynb",
+    "title": "Milestone Project 2. Tail-Risk Simulation and Withdrawal Stress Test",
+    "route": "projects/milestone-project-2/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/24 Chapter - Portfolio Foundations and Diversification.ipynb",
+    "title": "Chapter 24. Portfolio Foundations and Diversification",
+    "route": "risk-portfolios/portfolio-foundations-diversification/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/25 Chapter - Portfolio Simulation and Rebalancing.ipynb",
+    "title": "Chapter 25. Portfolio Simulation and Rebalancing",
+    "route": "risk-portfolios/portfolio-simulation-rebalancing/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/26 Chapter - Portfolio Optimization and Estimation Risk.ipynb",
+    "title": "Chapter 26. Portfolio Optimization and Estimation Risk",
+    "route": "risk-portfolios/portfolio-optimization-estimation-risk/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/27 Chapter - Indexes, Benchmarks, and Tracking.ipynb",
+    "title": "Chapter 27. Indexes, Benchmarks, and Tracking",
+    "route": "risk-portfolios/indexes-benchmarks-tracking/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/28 Chapter - CAPM, Alpha, Beta, and Factor Models.ipynb",
+    "title": "Chapter 28. CAPM, Alpha, Beta, and Factor Models",
+    "route": "risk-portfolios/capm-alpha-beta-factor-models/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/28A Milestone Project 03 - Index Tracking Portfolio Forward Test.ipynb",
+    "title": "Milestone Project 3. Index Tracking Portfolio Forward Test",
+    "route": "projects/milestone-project-3/"
+  },
+  {
+    "path": "notebooks/04 Section - Risk, Portfolios, and Asset Pricing/28B Case Study 01 - Client Portfolio Review and Sector Alpha Report.ipynb",
+    "title": "Case Study 1. Client Portfolio Review and Sector Alpha Report",
+    "route": "projects/case-study-1/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/00 Start Here - Section 05.ipynb",
+    "title": "Start Here",
+    "route": "trading/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/29 Chapter - Algorithmic Trading as a Research Process.ipynb",
+    "title": "Chapter 29. Algorithmic Trading as a Research Process",
+    "route": "trading/algorithmic-trading-research-process/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/30 Chapter - Technical Analysis Fundamentals.ipynb",
+    "title": "Chapter 30. Technical Analysis Fundamentals",
+    "route": "trading/technical-analysis-fundamentals/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/31 Chapter - Trend Indicators.ipynb",
+    "title": "Chapter 31. Trend Indicators",
+    "route": "trading/trend-indicators/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/32 Chapter - Momentum Indicators.ipynb",
+    "title": "Chapter 32. Momentum Indicators",
+    "route": "trading/momentum-indicators/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/33 Chapter - Volatility and Key-Level Features.ipynb",
+    "title": "Chapter 33. Volatility and Key-Level Features",
+    "route": "trading/volatility-key-level-features/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/34 Chapter - Combining Features and Signals.ipynb",
+    "title": "Chapter 34. Combining Features and Signals",
+    "route": "trading/combining-features-signals/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/35 Chapter - Vectorized Backtesting.ipynb",
+    "title": "Chapter 35. Vectorized Backtesting",
+    "route": "trading/vectorized-backtesting/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/36 Chapter - Costs, Biases, and Robustness.ipynb",
+    "title": "Chapter 36. Costs, Biases, and Robustness",
+    "route": "trading/costs-biases-robustness/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/37 Chapter - Forward Testing and Out-of-Sample Evaluation.ipynb",
+    "title": "Chapter 37. Forward Testing and Out-of-Sample Evaluation",
+    "route": "trading/forward-testing-out-of-sample/"
+  },
+  {
+    "path": "notebooks/05 Section - Systematic Strategy Research/37A Milestone Project 04 - Strategy Robustness and Forward-Test Notebook.ipynb",
+    "title": "Milestone Project 4. Strategy Robustness and Forward-Test Notebook",
+    "route": "projects/milestone-project-4/"
+  },
+  {
+    "path": "notebooks/06 Section - Public APIs and Crypto Markets/00 Start Here - Section 06.ipynb",
+    "title": "Start Here",
+    "route": "crypto/"
+  },
+  {
+    "path": "notebooks/06 Section - Public APIs and Crypto Markets/38 Chapter - Public Market Data APIs and Data Contracts.ipynb",
+    "title": "Chapter 38. Public Market Data APIs and Data Contracts",
+    "route": "crypto/public-market-data-apis/"
+  },
+  {
+    "path": "notebooks/06 Section - Public APIs and Crypto Markets/39 Chapter - Crypto Market Structure, Data, and Returns.ipynb",
+    "title": "Chapter 39. Crypto Market Structure, Data, and Returns",
+    "route": "crypto/crypto-market-structure-data-returns/"
+  },
+  {
+    "path": "notebooks/06 Section - Public APIs and Crypto Markets/40 Chapter - Crypto Indexes and Cross-Sectional Analysis.ipynb",
+    "title": "Chapter 40. Crypto Indexes and Cross-Sectional Analysis",
+    "route": "crypto/crypto-indexes-cross-sectional-analysis/"
+  },
+  {
+    "path": "notebooks/06 Section - Public APIs and Crypto Markets/41 Chapter - Crypto Portfolios, Rebalancing, and Optimization.ipynb",
+    "title": "Chapter 41. Crypto Portfolios, Rebalancing, and Optimization",
+    "route": "crypto/crypto-portfolios-rebalancing-optimization/"
+  },
+  {
+    "path": "notebooks/06 Section - Public APIs and Crypto Markets/42 Chapter - Spot, Futures, Leverage, and Exchange API Safety.ipynb",
+    "title": "Chapter 42. Spot, Futures, Leverage, and Exchange API Safety",
+    "route": "crypto/spot-futures-leverage-api-safety/"
+  },
+  {
+    "path": "notebooks/06 Section - Public APIs and Crypto Markets/42A Milestone Project 05 - Crypto Rebalancing Drift and Turnover Memo.ipynb",
+    "title": "Milestone Project 5. Crypto Rebalancing Drift and Turnover Memo",
+    "route": "projects/milestone-project-5/"
+  },
+  {
+    "path": "notebooks/07 Section - Machine Learning for Finance/00 Start Here - Section 07.ipynb",
+    "title": "Start Here",
+    "route": "machine-learning/"
+  },
+  {
+    "path": "notebooks/07 Section - Machine Learning for Finance/43 Chapter - Machine Learning Foundations and Linear Baselines.ipynb",
+    "title": "Chapter 43. Machine Learning Foundations and Linear Baselines",
+    "route": "machine-learning/ml-foundations-linear-baselines/"
+  },
+  {
+    "path": "notebooks/07 Section - Machine Learning for Finance/44 Chapter - Financial Classification and Regression.ipynb",
+    "title": "Chapter 44. Financial Classification and Regression",
+    "route": "machine-learning/financial-classification-regression/"
+  },
+  {
+    "path": "notebooks/07 Section - Machine Learning for Finance/45 Chapter - Financial Feature Engineering and Leakage Control.ipynb",
+    "title": "Chapter 45. Financial Feature Engineering and Leakage Control",
+    "route": "machine-learning/financial-feature-engineering-leakage/"
+  },
+  {
+    "path": "notebooks/07 Section - Machine Learning for Finance/46 Chapter - Chronological Model Validation and Stability.ipynb",
+    "title": "Chapter 46. Chronological Model Validation and Stability",
+    "route": "machine-learning/chronological-model-validation-stability/"
+  },
+  {
+    "path": "notebooks/07 Section - Machine Learning for Finance/47 Chapter - Neural Networks and Model Integration.ipynb",
+    "title": "Chapter 47. Neural Networks and Model Integration",
+    "route": "machine-learning/neural-networks-model-integration/"
+  },
+  {
+    "path": "notebooks/08 Section - Sequential Decisions and Reinforcement Learning/00 Start Here - Section 08.ipynb",
+    "title": "Start Here",
+    "route": "reinforcement-learning/"
+  },
+  {
+    "path": "notebooks/08 Section - Sequential Decisions and Reinforcement Learning/48 Chapter - Sequential Decisions and Reinforcement Learning Concepts.ipynb",
+    "title": "Chapter 48. Sequential Decisions and Reinforcement Learning Concepts",
+    "route": "reinforcement-learning/sequential-decisions-rl-concepts/"
+  },
+  {
+    "path": "notebooks/08 Section - Sequential Decisions and Reinforcement Learning/49 Chapter - Trading Environment Design and Q-Learning.ipynb",
+    "title": "Chapter 49. Trading Environment Design and Q-Learning",
+    "route": "reinforcement-learning/trading-environment-q-learning/"
+  },
+  {
+    "path": "notebooks/08 Section - Sequential Decisions and Reinforcement Learning/50 Chapter - Advanced Agents, Evaluation, Limitations, and Ethics.ipynb",
+    "title": "Chapter 50. Advanced Agents, Evaluation, Limitations, and Ethics",
+    "route": "reinforcement-learning/advanced-agents-evaluation-ethics/"
+  },
+  {
+    "path": "notebooks/09 Section - Safe Financial Systems Engineering/00 Start Here - Section 09.ipynb",
+    "title": "Start Here",
+    "route": "systems-engineering/"
+  },
+  {
+    "path": "notebooks/09 Section - Safe Financial Systems Engineering/51 Chapter - Event-Driven Architecture, Modularity, Configuration, and Tests.ipynb",
+    "title": "Chapter 51. Event-Driven Architecture, Modularity, Configuration, and Tests",
+    "route": "systems-engineering/event-driven-modular-architecture/"
+  },
+  {
+    "path": "notebooks/09 Section - Safe Financial Systems Engineering/52 Chapter - Scheduling, State, Recovery, and Security.ipynb",
+    "title": "Chapter 52. Scheduling, State, Recovery, and Security",
+    "route": "systems-engineering/scheduling-state-recovery-security/"
+  },
+  {
+    "path": "notebooks/09 Section - Safe Financial Systems Engineering/53 Chapter - Logs, Alerts, Observability, and Scaling Boundaries.ipynb",
+    "title": "Chapter 53. Logs, Alerts, Observability, and Scaling Boundaries",
+    "route": "systems-engineering/logs-alerts-observability-scaling/"
+  },
+  {
+    "path": "notebooks/09 Section - Safe Financial Systems Engineering/53A Case Study 02 - Building a Local Quantitative Trading Engine.ipynb",
+    "title": "Case Study 2. Building a Local Quantitative Trading Engine",
+    "route": "projects/case-study-2/"
+  },
+  {
+    "path": "notebooks/10 Reference and Closing/01 Projects and Applied Cases.ipynb",
+    "title": "Projects and Applied Cases",
+    "route": "projects/"
+  },
+  {
+    "path": "notebooks/10 Reference and Closing/02 Extras and Further Learning.ipynb",
+    "title": "Extras and Further Learning",
+    "route": "references/"
+  },
+  {
+    "path": "notebooks/10 Reference and Closing/03 Glossary.ipynb",
+    "title": "Glossary",
+    "route": "glossary/"
+  },
+  {
+    "path": "notebooks/10 Reference and Closing/04 Thank You for Reading.ipynb",
+    "title": "Thank You for Reading",
+    "route": "thank-you/"
+  }
+]

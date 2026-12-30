@@ -1,0 +1,17 @@
+{
+  "seed": 73,
+  "symbol": "QENG",
+  "initial_cash": 100000.0,
+  "trading_days": 260,
+  "short_window": 12,
+  "long_window": 48,
+  "volatility_window": 20,
+  "momentum_window": 5,
+  "max_target_weight": 0.75,
+  "volatility_ceiling": 0.32,
+  "drawdown_stop": 0.12,
+  "commission_bps": 2.0,
+  "slippage_bps": 3.0,
+  "min_trade_notional": 25.0,
+  "rebalance_tolerance": 0.03
+}
